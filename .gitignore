@@ -1,0 +1,21 @@
+﻿@"
+# Ignorar ambiente virtual
+venv/
+
+# Cache e bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos sensíveis
+.env
+"@ | Out-File -Encoding utf8 .gitignore
